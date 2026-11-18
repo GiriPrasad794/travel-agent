@@ -1,4 +1,4 @@
-
+const API = import.meta.env.VITE_API_BASE_URL || "";
 import { useState } from "react";
 import {
   Plane,
@@ -12,7 +12,7 @@ import {
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-const API = import.meta.env.VITE_API_BASE_URL || "";
+
 
 // Reusable Markdown section
 function Section({ title, children }) {
